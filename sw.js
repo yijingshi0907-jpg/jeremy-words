@@ -1,4 +1,4 @@
-const CACHE = "word-desk-v5";
+const CACHE = "word-desk-v6";
 const SCOPE = "/jeremy-words";
 const ASSETS = [
   SCOPE + "/",
